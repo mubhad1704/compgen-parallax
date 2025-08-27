@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolution of Computers</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Cinzel:wght@400..900&family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Croissant+One&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Forum&family=Hind:wght@300;400;500;600;700&family=Iceland&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lexend:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Redressed&family=Roboto+Slab:wght@100..900&family=Tangerine:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+
+    <nav class="bg-gray-100/20 fixed w-full z-20 top-0 left-0 border-b border-gray-200/20 ">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+
+                <span
+                    class="headname self-center text-2xl font-semibold whitespace-nowrap dark:text-white ">CompGen</span>
+            </a>
+            <button data-collapse-toggle="navbar-hamburger" type="button"
+                class="inline-flex items-center justify-center p-2 w-10 h-10 text-sm text-gray-500 rounded-lg hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+                aria-controls="navbar-hamburger" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                    viewBox="0 0 17 14">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M1 1h15M1 7h15M1 13h15" />
+                </svg>
+            </button>
+            <div class="hidden w-full" id="navbar-hamburger">
+                <ul class="flex flex-col font-medium mt-4 rounded-lg bg-gray-50 dark:bg-gray-800 dark:border-gray-700">
+                    <li>
+                        <a href="#" class="block py-2 px-3 text-white bg-blue-700 rounded-sm dark:bg-blue-600"
+                            aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white">Services</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 dark:text-gray-400 md:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white">Pricing</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1>The Evolution of Computers</h1>
+            <p>From room-sized machines to the palm of your hand.</p>
+            <button id="startButton">Start Journey</button>
+            <audio id="audio" src="./background.mp3" controls style="display:none;"></audio>
+        </div>
+    </div>
+
+
+
+    <!-- First Generation -->
+    <div class="section gen1">
+        <div class="section-content">
+            <h1 class="typing-text">First Generation (1940s - 1950s)</h1>
+            <p>The first generation of computers used vacuum tubes for circuitry and magnetic drums for memory. They
+                were enormous, consumed huge power, and were extremely costly. Examples include ENIAC and UNIVAC.</p>
+        </div>
+    </div>
+    <div class="sec-about" style="background-image: url(images/bg_1.png);">
+        <h1>What were First-Generation Computers?</h1>
+
+        <div class="about-card abc1">
+            <p>
+                The technology behind the first-generation computers was a fragile glass device,
+                called a <i>vacuum tube</i>. These computers were very heavy and really large.
+                They were unreliable, consumed massive power, and programming them was tedious since they used
+                <i>low-level languages</i> with no operating systems.
+            </p>
+            <p>
+                First-generation computers were mainly used for <i>calculation, storage, and control</i> purposes.
+                <i>Punch cards</i> were introduced for external data storage.
+            </p>
+        </div>
+    </div>
+
+
+    <!-- Second Generation -->
+    <div class="section gen2">
+        <div class="section-content">
+            <h1 class="typing-text">Second Generation (1950s - 1960s)</h1>
+            <p>Transistors replaced vacuum tubes, making computers smaller, faster, and more energy-efficient.
+                Programming shifted from machine code to assembly language.</p>
+        </div>
+    </div>
+    <div
+        class="ex-sec my-10 h-120 flex flex-col items-center justify-center gap-8 bg-[url('images/bg_1.png')] bg-cover bg-center bg-no-repeat dark:bg-[url('images/bg_1.png')]">
+        <h1 class="text-center text-3xl font-bold mb-10">Examples of Second-Generation Computers</h1>
+        <div class="mt-10">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-8 py-12">
+                <div class="example-card">
+                    <img src="images/IBM 1401.jpg" alt="IBM 1401" class="example-img">
+                    <h2 class="example-title">IBM 1401</h2>
+                </div>
+                <div class="example-card">
+                    <img src="images/IBM 7094.jpg" alt="IBM 7090" class="example-img">
+                    <h2 class="example-title">IBM 7090</h2>
+                </div>
+                <div class="example-card">
+                    <img src="images/CDC 6600.jpg" alt="CDC 1604" class="example-img">
+                    <h2 class="example-title">CDC 1604</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Third Generation -->
+    <div class="section gen3">
+        <div class="section-content">
+            <h1 class="typing-text">Third Generation (1960s - 1970s)</h1>
+            <div>
+                <p class="shadow shadow-lg">Integrated Circuits (ICs) replaced transistors, further reducing size and
+                    cost. Computers became more reliable and introduced keyboards and monitors.</p>
+            </div>
+        </div>
+    </div>
+    <div class="sec-about h-230 flex flex-col items-center justify-center gap-6"
+        style="background-image: linear-gradient(rgba(230, 230, 230, 0.5), rgba(192, 192, 192, 0.5)) ;">
+        <h1>Features of Third Generation Computers</h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl">
+
+            <div class="about-card">
+                <h2 class="card-title">Speed & Performance</h2>
+                <p>Computation time decreased from microseconds to nanoseconds, making them far faster than earlier
+                    generations.</p>
+            </div>
+
+            <div class="about-card">
+                <h2 class="card-title">Input & Output</h2>
+                <p>Punch cards were replaced by mouse and keyboard, introducing modern ways of interacting with
+                    computers.</p>
+            </div>
+
+            <div class="about-card">
+                <h2 class="card-title">Software Advances</h2>
+                <p>Supported multiprogramming, time-sharing, and remote processing. Popular languages: BASIC, Pascal,
+                    ALGOL-68, COBOL, and FORTRAN-II.</p>
+            </div>
+
+            <div class="about-card">
+                <h2 class="card-title">Storage</h2>
+                <p>Larger memory capacity with magnetic storage, improving efficiency and reliability.</p>
+            </div>
+
+        </div>
+
+        <h2 class="mt-10 text-2xl font-bold font-[Lexend]">Examples of Third Generation Computers</h2>
+        <ul class="examples-list">
+            <li>IBM 370</li>
+            <li>PDP-11</li>
+            <li>IBM System/360</li>
+            <li>UNIVAC 1108</li>
+            <li>Honeywell-6000</li>
+            <li>DEC series</li>
+            <li>ICL 2900</li>
+        </ul>
+    </div>
+
+
+    <!-- Fourth Generation -->
+    <div class="section gen4">
+        <div class="section-content">
+            <h1 class="typing-text">Fourth Generation (1970s - 1990s)</h1>
+            <p>Microprocessors revolutionized computing, leading to personal computers (PCs). Companies like Apple, IBM,
+                and Microsoft shaped the industry during this period.</p>
+        </div>
+    </div>
+    <!-- Fourth Gen Features Section -->
+    <div class="features-section px-8 py-16 bg-gray-100 flex flex-col items-center justify-center gap-8 h-150"
+        style="background-image: linear-gradient(rgba(235, 235, 235, 0.5), rgba(182, 181, 181, 0.5)) ;">
+        <h1 class="text-3xl font-extrabold text-center mb-12 font-[Lexend]">
+            Features of Fourth Generation Computers
+        </h1>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="feature-card">
+                <i class="fa-solid fa-microchip feature-icon"></i>
+                <h2 class="feature-title">Smaller and More Efficient</h2>
+                <p class="feature-text">
+                    VLSI technology made computers more compact, requiring less power and offering greater performance.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-gauge-high feature-icon"></i>
+                <h2 class="feature-title">Increased Storage and Speed</h2>
+                <p class="feature-text">
+                    These computers had larger memory capacities and much faster processing speeds.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-laptop feature-icon"></i>
+                <h2 class="feature-title">Portability</h2>
+                <p class="feature-text">
+                    Thanks to VLSI, computers became more portable and affordable.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-desktop feature-icon"></i>
+                <h2 class="feature-title">First Personal Computers</h2>
+                <p class="feature-text">
+                    The introduction of microprocessors led to the first PCs, such as the IBM PC.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-users feature-icon"></i>
+                <h2 class="feature-title">Affordability</h2>
+                <p class="feature-text">
+                    These computers became more accessible to the public, sparking the PC revolution.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Fifth Generation & Beyond -->
+    <div class="section gen5">
+        <div class="section-content">
+            <h1 class="typing-text">Fifth Generation (1990s - Present)</h1>
+            <p>Modern computers use Artificial Intelligence, Cloud Computing, and Quantum Computing. Devices are faster,
+                portable, and integral to everyday life.</p>
+        </div>
+    </div>
+
+    <!-- Future -->
+    <div class="section future">
+        <div class="section-content">
+            <h1 class="typing-text">The Future of Computing</h1>
+            <p>Quantum computing, AI integration, and bio-computing are expected to reshape the digital world. The
+                possibilities are limitless.</p>
+        </div>
+    </div>
+
+
+
+    <footer class="bg-black rounded-lg shadow-sm m-4">
+        <div class="w-full max-w-screen-xl mx-auto h-10 md:py-8 flex items-center justify-center">
+
+            <span class="block text-sm text-gray-500 sm:text-center dark:text-gray-400 ">© 2025 <a
+                    href="https://flowbite.com/" class="hover:underline"></a>. All Rights Reserved.</span>
+        </div>
+    </footer>
+
+
+
+
+    <script>
+        document.getElementById('startButton').addEventListener('click', () => {
+            document.getElementById('audio').play();
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>

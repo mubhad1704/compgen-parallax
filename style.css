@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.headname {
+    font-family: "Cinzel", serif;
+    text-shadow: 0px 2px 7px rgb(63, 62, 62);
+}
+
+.hero {
+    background-image: url("images/bg_2.png");
+    min-height: 100vh;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    z-index: 2;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 8px black;
+    font-weight: bolder;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    margin: 10px 0;
+    font-weight: 500;
+    font-style: italic;
+    font-family: "Crimson Pro", serif;
+    letter-spacing: 1px;
+    text-shadow: 0px 2px 7px rgb(63, 62, 62);
+}
+
+.hero-content button {
+    padding: 10px 20px;
+    background: #c7c7c7;
+    border: none;
+    border-radius: 5px;
+    color: black;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+    font-family: "Lexend", sans-serif;
+    font-weight: bolder
+}
+
+.hero-content button:hover {
+    background: #808080;
+}
+
+/* Sections */
+.section {
+    min-height: 100vh;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.section-content {
+    z-index: 2;
+    color: white;
+    text-align: center;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.sec-about {
+
+    background-size: cover;
+    z-index: 2;
+    color: black;
+    text-align: center;
+    max-width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.sec-about h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bolder;
+    font-family: "Lexend", sans-serif;
+}
+
+.sec-about p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    font-weight: bold;
+    font-family: "Exo 2", sans-serif;
+
+}
+
+
+.section-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: bolder;
+    font-family: "Lexend", sans-serif;
+}
+
+.section-content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    font-weight: bold;
+    font-family: "Exo 2", sans-serif;
+    text-shadow: 0px 2px 7px gray;
+}
+
+/* Backgrounds for Generations */
+.gen1 {
+    background-image: url("images/first_gen.png");
+}
+
+.gen2 {
+    background-image: url("images/second_gen.png");
+}
+
+.gen3 {
+    background-image: url("images/third_gen.png");
+}
+
+.gen4 {
+    background-image: url("images/fourth_gen.png");
+}
+
+.gen5 {
+    background-image: url("images/fifth_gen.png");
+}
+
+.future {
+    background-image: url("images/AI.png");
+}
+
+/* Typing effect */
+.typing-text {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid orange;
+    animation: typing 4s steps(40, end), blink 0.7s infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0
+    }
+
+    to {
+        width: 100%
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent
+    }
+}
+
+.example-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.example-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.example-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.example-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-top: 12px;
+    font-family: "Lexend", sans-serif;
+    color: #333;
+}
+
+.features-section {
+    text-align: center;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.feature-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-family: "Lexend", sans-serif;
+    color: #222;
+}
+
+.feature-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    font-family: "Exo 2", sans-serif;
+    color: #555;
+}
+
+.about-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+.about-card i {
+    color: #2563eb;
+    /* highlight keywords in blue */
+    font-weight: 500
+}
+
+.abc1 {
+    background-color: #f8f8f8;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-family: "Lexend", sans-serif;
+    color: #222;
+}
+
+.examples-list {
+    margin-top: 15px;
+    list-style: none;
+    padding: 0;
+    font-size: 1rem;
+    font-family: "Exo 2", sans-serif;
+}
+
+.examples-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.examples-list li:last-child {
+    border-bottom: none;
+}
